@@ -56,3 +56,5 @@ while True:
     time.sleep(30)
 ```
 
+![image1](https://github.com/ALANCRUZ96942/semana-i-2022/blob/main/assets/act1.1.jpeg)
+
