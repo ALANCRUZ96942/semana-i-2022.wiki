@@ -1,10 +1,11 @@
 ### Dia 1
 
+Se realizaron pruebas con el protocolo mqtt
+
+Primero se envió información de nuestra computadora a los tópicos de nuestros compañeros.
+Siendo una de ellas, los programas en memoria, obtenidos mediante la función:
 
 ```python
-
-
-
 
 
 def getListOfProcessSortedByMemory():
@@ -26,3 +27,12 @@ def getListOfProcessSortedByMemory():
     listOfProcObjects = sorted(listOfProcObjects, key=lambda procObj: procObj['vms'], reverse=True)
     return listOfProcObjects
 ```
+Posteriormente nos conectamos a un broker mqtt como clientes.
+
+``` python
+client = paho.Client()
+client.connect("broker.mqttdashboard.com", 1883)
+client.loop_start()
+proc = getListOfProcessSortedByMemory()
+```
+
