@@ -61,3 +61,7 @@ bases de datos, en un tópico con nuestro Nombre:
 ```
 Todo esto de manera periódica (cada 2 minutos)
 
+Video del uncionamiento:
+<iframe width="420" height="315"
+src="https://www.youtube.com/embed/lxdiAYuM1jk">
+</iframe>
