@@ -1,6 +1,8 @@
 ### Dia 1
 
-Se realizaron pruebas con el protocolo mqtt
+##Se realizaron pruebas con el protocolo mqtt
+
+#Envío de datos
 
 Primero se envió información de nuestra computadora a los tópicos de nuestros compañeros.
 Siendo una de ellas, los programas en memoria, obtenidos mediante la función:
@@ -55,6 +57,39 @@ while True:
     print("proc: ", parseProc())
     time.sleep(30)
 ```
+Obteniendo la impresión que se muestra a continuación:
 
 ![image1](https://github.com/ALANCRUZ96942/semana-i-2022/blob/main/assets/act1.1.jpeg)
+
+# Subscripción a tópico
+
+De igual manera, se hizo una subscripción a cada uno de los tópicos de los compañeros, en mi caso, a dos (Dafne y Moisés)
+Por ejemplo en el de frecuencia como se muestra a continuación, recibiendo al final un promedio:
+
+
+``` python
+
+ef on_message(client, userdata, msg):
+    averageFrec = 0
+    if (msg.topic == "dafne/frec"):
+        frecs[0] = float(parse(str(msg.payload)))
+    if (msg.topic == "miles/frec"):
+        frecs[1] = float(parse(str(msg.payload)))
+    for i in frecs:
+        averageFrec += i
+```
+
+Finalmente se suscribe a los tópicos
+``` python 
+client = paho.Client()
+client.on_message = on_message
+client.connect("broker.mqttdashboard.com", 1883)
+client.subscribe("dafne/frec", qos=1)
+client.subscribe("dafne/nuc", qos=1)
+client.loop_forever()
+```
+Obteniendo los resultados siguientes:
+
+
+![image1](https://github.com/ALANCRUZ96942/semana-i-2022/blob/main/assets/act1.2.jpeg)
 
