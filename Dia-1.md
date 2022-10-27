@@ -59,7 +59,7 @@ while True:
 ```
 Obteniendo la impresión que se muestra a continuación:
 
-![image1](https://github.com/ALANCRUZ96942/semana-i-2022/blob/main/assets/act1.1.jpeg)
+![image1](https://github.com/ALANCRUZ96942/semana-i-2022/blob/main/assets/act1.2.jpeg)
 
 # Subscripción a tópico
 
@@ -91,5 +91,5 @@ client.loop_forever()
 Obteniendo los resultados siguientes:
 
 
-![image1](https://github.com/ALANCRUZ96942/semana-i-2022/blob/main/assets/act1.2.jpeg)
+![image1](https://github.com/ALANCRUZ96942/semana-i-2022/blob/main/assets/act1.1.jpeg)
 
