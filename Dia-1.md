@@ -36,3 +36,23 @@ client.loop_start()
 proc = getListOfProcessSortedByMemory()
 ```
 
+Finalmente enviamos todos nuestros datos como se observa a continuación, de una manera periódica (cada 30 segundos):
+
+``` python 
+while True:
+    proc = getListOfProcessSortedByMemory()
+    (rc, att) = client.publish("Alan/frec", str(psutil.cpu_freq()[0]), qos = 1)  #se envía la frecuencia de cpu
+    (rc, att) = client.publish("Alan/nuc", str(psutil.cpu_count()), qos = 1) #se envía el número de nucleos de la computadora
+    (rc, att) = client.publish("Alan/uso", str(psutil.cpu_percent(4)), qos = 1)# se envía el uso del cpu
+    (rc, att) = client.publish("Alan/mem", str(psutil.virtual_memory()[0]), qos = 1)#se envía el uso de la memoria
+    (rc, att) = client.publish("Alan/proc", str(parseProc()), qos = 1)#se envía el programa que utiliza más memoria
+
+    #se imprimen los datos en consola
+    print("frec: ", psutil.cpu_freq()[0])
+    print("nuc: ", psutil.cpu_count())
+    print("uso: ", psutil.cpu_percent(4))
+    print("mem: ", psutil.virtual_memory()[0])
+    print("proc: ", parseProc())
+    time.sleep(30)
+```
+
