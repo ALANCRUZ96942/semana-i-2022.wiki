@@ -38,4 +38,36 @@ const char* ssid = "Tec";
 
 ```
 
+De esta manera se realizaron las configuraciones necesarias para cada sensor, 
+inicializándolos en un método propio:
+
+1.- Sensor PIR
+``` C
+void pir_setup(){
+  pinStatePrevious = pinStateCurrent; // store old state
+  pinStateCurrent = digitalRead(PIN_TO_SENSOR);   // read new state
+
+  if (pinStatePrevious == LOW && pinStateCurrent == HIGH) 
+  {   // pin state change: LOW -> HIGH
+    Serial.println("Motion detected!");
+    pirValue = 1;
+    // TODO: turn on alarm, light or activate a device ... here
+  }
+  else if (pinStatePrevious == HIGH && pinStateCurrent == LOW) 
+  {   // pin state change: HIGH -> LOW
+    
+    Serial.println("Motion stopped!");
+    pirValue = 0;
+    // TODO: turn off alarm, light or deactivate a device ... here
+  }
+  
+  }
+
+```
+
+
+
+
+
+
 
