@@ -4,7 +4,7 @@ Para la entrega final se realizó una conexión del ESP32 con Firebase
 
 Para
 
-``` Arduino 
+``` C
 #define API_KEY "AIzaSyDAevrT5wmuxqptMnlTghUnvpZPV0pfTa4"
 
 // Insert RTDB URLefine the RTDB URL */
