@@ -340,5 +340,13 @@ Finalmente de igual manera se realizó una aplicación en AppInventor para el en
 
 ![](https://github.com/ALANCRUZ96942/semana-i-2022/blob/main/assets/screenshot.jpeg)
 
+Funcionando de la siguiente manera:
+
+### Bloques para la recepción de datos
+![](https://github.com/ALANCRUZ96942/semana-i-2022/blob/main/assets/recepcion.png)
+
+
+### Bloques para el envío de datos
+![](https://github.com/ALANCRUZ96942/semana-i-2022/blob/main/assets/envio.png)
 
 
