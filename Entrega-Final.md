@@ -332,7 +332,13 @@ Imagen de prototipo físico:
 
 ![Prototipo](https://github.com/ALANCRUZ96942/semana-i-2022/blob/main/assets/prototipo.jpeg)
 
+Video de funcionamiento:
+[![Video](https://img.youtube.com/vi/eBISrXU2X84/0.jpg)](https://www.youtube.com/watch?v=eBISrXU2X84)
 
+Finalmente de igual manera se realizó una aplicación en AppInventor para el envío y recepción de los datos:
+
+
+![](https://github.com/ALANCRUZ96942/semana-i-2022/blob/main/assets/screenshot.jpeg)
 
 
 
