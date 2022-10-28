@@ -61,7 +61,7 @@ bases de datos, en un tópico con nuestro Nombre:
 ```
 Todo esto de manera periódica (cada 2 minutos)
 
-Video del uncionamiento:
+Video del funcionamiento:
 
 
 [![Video](https://img.youtube.com/vi/lxdiAYuM1jk/0.jpg)](https://www.youtube.com/watch?v=lxdiAYuM1jk)
