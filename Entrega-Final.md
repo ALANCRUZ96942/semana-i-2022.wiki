@@ -319,6 +319,18 @@ void loop() {
 
 ```
 
+## Conexiones de Hardware
+
+Las conexiones del ESP32 a los sensores y actuadores (LED y Display) son las siguientes:
+
+
+
+
+
+
+Imagen de prototipo físico:
+
+![Prototipo](https://github.com/ALANCRUZ96942/semana-i-2022/blob/main/assets/prototipo.jpeg)
 
 
 
