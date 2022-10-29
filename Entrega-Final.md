@@ -338,7 +338,7 @@ Video de funcionamiento:
 Finalmente de igual manera se realizó una aplicación en AppInventor para el envío y recepción de los datos:
 
 
-![](https://github.com/ALANCRUZ96942/semana-i-2022/blob/main/assets/screenshot.jpeg)
+![](https://github.com/ALANCRUZ96942/semana-i-2022/blob/main/assets/screenshot.jpeg| width=100)
 
 Funcionando de la siguiente manera:
 
